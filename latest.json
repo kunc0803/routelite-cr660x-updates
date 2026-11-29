@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.27.1",
+ "version": "v2026.11.28.1",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.11.27.1.tar.gz",
- "sha256": "82c0e2905c69c22def3217a909ac7cb3a4b709821512f404a4eaea9c9568c0f7",
- "size": 116703,
- "notes": "第一次登录会提醒把面板放到手机桌面或电脑书签，按你的设备和浏览器给出步骤。",
- "published": "2026-11-27",
+ "package": "packages/v2026.11.28.1.tar.gz",
+ "sha256": "c5e252910a5328c23d96d768756858ed7e6e447ccf8041e3446a8cbad5b3a352",
+ "size": 118274,
+ "notes": "本地节点可以加备注：点节点后面的「备注」写一句说明（比如公司专线、晚上用），显示在节点名字下面，也能用搜索框搜到。节点名字和线路设置都不会变。",
+ "published": "2026-11-29",
  "mirrors": []
 }
