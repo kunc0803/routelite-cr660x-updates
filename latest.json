@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.30.2",
+ "version": "v2026.11.30.3",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.11.30.2.tar.gz",
- "sha256": "e04f29eacb377e155d284c96f480945d0fbdf057e30b0760164f183a45320649",
- "size": 120654,
- "notes": "新增「eSIM 卡」栏目（在「系统设置」后面）：回国用 eSIM 旅行卡上网的注意事项、套餐说明、新加坡 IP 套餐参考价和购买链接。",
+ "package": "packages/v2026.11.30.3.tar.gz",
+ "sha256": "fbe040cd6e0c2df9490a16a4d233434a6538436c6b810ca630f1dade4d50d8d5",
+ "size": 120992,
+ "notes": "「eSIM 卡」栏目里的购买链接改成直接写出网址（点一下全选），旁边加了「复制链接」和「打开」两个按钮，方便把网址发给朋友。",
  "published": "2026-11-30",
  "mirrors": []
 }
