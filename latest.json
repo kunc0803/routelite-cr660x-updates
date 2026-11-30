@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.29.2",
+ "version": "v2026.11.29.3",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.11.29.2.tar.gz",
- "sha256": "c4ccb3d1ae740aee5e2e7aeffebfc6658e0ba634982e5e15769302f57e3bbac4",
- "size": 119496,
- "notes": "页面整理：iPhone 检测结果不对的解决办法挪到「检查设置」检测网站旁边，先说原因再说步骤；规则顺序改成「规则谁先生效」；常用服务分类默认折叠；各服务包含哪些网站的清单挪到说明页。",
+ "package": "packages/v2026.11.29.3.tar.gz",
+ "sha256": "067250ea9fc235df90f1f3cf0082a6396105ca02c0ac6b893b5431e4c79702c6",
+ "size": 119580,
+ "notes": "网站分流页顶部加回「分流 / IP 检测」链接，改完规则、点「应用」后可以直接点开核对。（上一版整理时误删了这个链接。）",
  "published": "2026-11-30",
  "mirrors": []
 }
