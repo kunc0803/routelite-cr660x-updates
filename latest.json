@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.29.1",
+ "version": "v2026.11.29.2",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.11.29.1.tar.gz",
- "sha256": "2e50920ddf1418cd78c1adf0c7c23f55be633f08a280b4103914a8a1b4a1bb26",
- "size": 118355,
- "notes": "新增「系统设置」入口：面板升级、改管理密码、添加到桌面、帮助都放在这里，「检查设置」里只留检查代理的内容。",
+ "package": "packages/v2026.11.29.2.tar.gz",
+ "sha256": "c4ccb3d1ae740aee5e2e7aeffebfc6658e0ba634982e5e15769302f57e3bbac4",
+ "size": 119496,
+ "notes": "页面整理：iPhone 检测结果不对的解决办法挪到「检查设置」检测网站旁边，先说原因再说步骤；规则顺序改成「规则谁先生效」；常用服务分类默认折叠；各服务包含哪些网站的清单挪到说明页。",
  "published": "2026-11-30",
  "mirrors": []
 }
