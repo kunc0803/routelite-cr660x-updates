@@ -1,10 +1,10 @@
 {
- "version": "v2026.11.30.1",
+ "version": "v2026.11.30.2",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.11.30.1.tar.gz",
- "sha256": "acdd8a23ad8d17cfca9a096e4310bc1c7d3058be42fc2274c6a1e17e497854e6",
- "size": 119568,
- "notes": "访客 Wi-Fi 的取名提示改得更直白：名字随便起，只要和主 Wi-Fi、智能家居 Wi-Fi 的名字都不一样就行，不再让人以为必须叫「xx-访客」。",
+ "package": "packages/v2026.11.30.2.tar.gz",
+ "sha256": "e04f29eacb377e155d284c96f480945d0fbdf057e30b0760164f183a45320649",
+ "size": 120654,
+ "notes": "新增「eSIM 卡」栏目（在「系统设置」后面）：回国用 eSIM 旅行卡上网的注意事项、套餐说明、新加坡 IP 套餐参考价和购买链接。",
  "published": "2026-11-30",
  "mirrors": []
 }
