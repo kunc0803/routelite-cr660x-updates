@@ -1,10 +1,10 @@
 {
- "version": "v2026.12.01.1",
+ "version": "v2026.12.01.2",
  "board": "xiaomi,mi-router-cr660x",
- "package": "packages/v2026.12.01.1.tar.gz",
- "sha256": "5214203f4282471913ec1eed2e779dd5da1828dedaf421ed444796717d8d9283",
- "size": 122691,
- "notes": "家宽可以直接粘贴 vless、trojan 等链接；重复添加同一个家宽会提示；同一台服务器不再自己连自己",
+ "package": "packages/v2026.12.01.2.tar.gz",
+ "sha256": "76fd2ff907901964132d901f29c9eb818d51ec248cbc80429708f7f7b50c012d",
+ "size": 122730,
+ "notes": "修复手机上 DNS 说明文字超出屏幕",
  "published": "2026-12-01",
  "mirrors": []
 }
